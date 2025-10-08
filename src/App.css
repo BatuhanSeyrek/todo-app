@@ -1,0 +1,120 @@
+/* src/App.css - To-Do Uygulaması Stilleri */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.todo-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Form Stili */
+.todo-form {
+    display: flex;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.todo-form input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.todo-form button {
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.todo-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Liste Stili */
+.todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #ffffff;
+    border-left: 5px solid #007bff;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.2s;
+}
+
+.todo-text {
+    flex-grow: 1;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Tamamlanmış Görev Stili */
+.todo-item.completed {
+    opacity: 0.6;
+    border-left-color: #28a745; /* Yeşil renk */
+    background: #e9f7ef;
+}
+
+.todo-item.completed .todo-text {
+    text-decoration: line-through; /* Üzeri çizili */
+    color: #6c757d;
+}
+
+/* Sil Butonu */
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* Liste Boşken Mesaj */
+.empty-message {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+}
